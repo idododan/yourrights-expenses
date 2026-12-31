@@ -3,7 +3,7 @@
     "id": "yourrights",
     "name": "YourRights"
   },
-  "generated_at": "2026-12-27T00:22:27Z",
+  "generated_at": "2026-12-31T09:06:10Z",
   "expenses": [
     {
       "id": "2671f436319443997a24f6ddd0d94cac0538f28d21f33c50bce87362f0ef1fdb",
@@ -441,7 +441,7 @@
       "source": "gmail",
       "inbox": "gmail",
       "sender": "google.com",
-      "subject": "Google: We've received your payment for 7492-5630-3334",
+      "subject": "Google: We've received your payment",
       "label": "Receipts",
       "also_seen_in": [],
       "file": null,
@@ -461,7 +461,7 @@
       "source": "gmail",
       "inbox": "gmail",
       "sender": "google.com",
-      "subject": "Google: We've received your payment for 7492-5630-3334",
+      "subject": "Google: We've received your payment",
       "label": "Receipts",
       "also_seen_in": [],
       "file": null,
