@@ -3,7 +3,7 @@
     "id": "yourrights",
     "name": "YourRights"
   },
-  "generated_at": "2026-12-31T09:06:10Z",
+  "generated_at": "2027-01-01T22:24:37Z",
   "expenses": [
     {
       "id": "2671f436319443997a24f6ddd0d94cac0538f28d21f33c50bce87362f0ef1fdb",
@@ -542,6 +542,26 @@
       "inbox": "mgs-info",
       "sender": "mail.anthropic.com",
       "subject": "Your receipt from Anthropic, PBC #2129-7416-1128",
+      "label": "Receipts",
+      "also_seen_in": [],
+      "file": null,
+      "project": "yourrights",
+      "shared": true,
+      "receipt_total": null
+    },
+    {
+      "id": "6d4840590ffe365bc721411290d0a234aecb530c35020e91fe541cdc1ad54459",
+      "date": "2027-01-01",
+      "merchant": "Anthropic",
+      "merchant_raw": "Anthropic, PBC",
+      "reference": "2498-2536-7730",
+      "amount": 59.0,
+      "currency": "ILS",
+      "status": "ok",
+      "source": "gmail",
+      "inbox": "mgs-info",
+      "sender": "mail.anthropic.com",
+      "subject": "Your receipt from Anthropic, PBC #2498-2536-7730",
       "label": "Receipts",
       "also_seen_in": [],
       "file": null,
